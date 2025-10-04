@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>抽選結果</title>
+    <link rel="stylesheet" href="/css/style.css?v=134476">
+</head>
+<body>
+    <div class="container">
+        <h1 th:text="${cup}"></h1>
+
+        <h2>選出されたポケモン</h2>
+        <!-- class="result" を追加 -->
+        <ul class="result">
+            <li th:each="poke : ${selectedPokemon}" th:text="${poke}"></li>
+        </ul>
+
+		<a href="/index" class="back-link">戻る</a>
+    </div>
+</body>
+</html>

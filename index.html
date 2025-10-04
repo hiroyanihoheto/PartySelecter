@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>カップ選択</title>
+<link rel="stylesheet" href="/css/style.css?v=134476">
+
+</head>
+<body>
+	<div class="container">
+<h1>カップを選択してください</h1>
+
+<form action="/draw" method="post">
+    <label><input type="radio" name="cup" value="ニンテンドウカップ’９７" required> ニンテンドウカップ’９７</label><br>
+    <label><input type="radio" name="cup" value="ニンテンドウカップ’９８"> ニンテンドウカップ’９８</label><br>
+    <label><input type="radio" name="cup" value="ニンテンドウカップ’９９"> ニンテンドウカップ’９９</label><br>
+    <label><input type="radio" name="cup" value="ファンシーカップ"> ファンシーカップ</label><br>
+    <label><input type="radio" name="cup" value="イエローカップ"> イエローカップ</label><br>
+    <label><input type="radio" name="cup" value="ウルトラカップ"> ウルトラカップ</label><br><br>
+
+    <button type="submit">抽選開始</button>
+</form>
+</div>
+</body>
+</html>
